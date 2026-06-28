@@ -1,0 +1,640 @@
+                    <div class="slide">
+
+                        <img src="assets/images/img6.jpg" alt="Nuestro recuerdo más especial">
+
+                        <div class="caption">
+
+                            Y este... quiero que sea solo el comienzo de muchos recuerdos más. ❤️
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <button class="nav next">
+
+                    ❯
+
+                </button>
+
+            </div>
+
+            <div class="dots">
+
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+
+            </div>
+
+        </section>
+
+        <!-- PREGUNTA -->
+
+        <section id="questionSection" class="hidden reveal">
+
+            <div class="glass question-card">
+
+                <h2>
+
+                    Tenemos una salida pendiente hoy... ❤️
+
+                </h2>
+
+                <p>
+
+                    ¿Aceptas salir conmigo?
+
+                </p>
+
+                <div class="buttons">
+
+                    <button id="yesBtn" class="yes">
+
+                        Sí ❤️
+
+                    </button>
+
+                    <button id="noBtn" class="no">
+
+                        No 😒
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- EFECTOS -->
+
+        <div id="confetti"></div>
+
+        <div id="heartRain"></div>
+
+        <!-- FINAL -->
+
+        <section id="finalSection" class="hidden">
+
+            <div class="overlay-blur"></div>
+
+            <div class="final-card glass">
+
+                <img src="assets/images/img6.jpg"
+                    class="final-photo"
+                    alt="Nuestro recuerdo">
+
+                <h2>
+
+                    Para ti, Valeria ❤️
+
+                </h2>
+
+                <div id="finalMessage">
+
+                </div>
+
+                <button id="finalButton">
+
+                    Vamos a crear otro recuerdo juntos ❤️
+
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- BOTÓN SUBIR -->
+
+    <button id="topButton">
+
+        ↑
+
+    </button>
+
+    <!-- MENSAJE CUANDO PULSEN NO -->
+
+    <div id="invalidMessage">
+
+        Esa opción es inválida 🤭
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+/*======================================================
+BOTÓN VER RECUERDOS
+======================================================*/
+
+.next-section{
+
+padding:40px 20px 100px;
+display:flex;
+justify-content:center;
+
+}
+
+.primary-btn{
+
+padding:18px 45px;
+border:none;
+border-radius:60px;
+cursor:pointer;
+font-size:18px;
+font-weight:600;
+color:white;
+background:linear-gradient(135deg,#ff5fa2,#ff7eb8);
+transition:.35s;
+box-shadow:0 15px 35px rgba(255,95,162,.35);
+
+}
+
+.primary-btn:hover{
+
+transform:translateY(-6px) scale(1.05);
+
+}
+
+/*======================================================
+GALERÍA
+======================================================*/
+
+#gallerySection{
+
+padding:100px 20px;
+text-align:center;
+
+}
+
+#gallerySection h2{
+
+font-size:40px;
+margin-bottom:50px;
+
+}
+
+.carousel{
+
+position:relative;
+max-width:900px;
+margin:auto;
+
+}
+
+.slides{
+
+position:relative;
+overflow:hidden;
+border-radius:25px;
+
+}
+
+.slide{
+
+display:none;
+animation:fade .8s;
+
+}
+
+.slide.active{
+
+display:block;
+
+}
+
+.slide img{
+
+width:100%;
+height:600px;
+object-fit:cover;
+border-radius:25px;
+box-shadow:0 20px 50px rgba(0,0,0,.45);
+
+}
+
+.caption{
+
+margin-top:20px;
+font-size:22px;
+font-weight:500;
+
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+transform:scale(.97);
+
+}
+
+to{
+
+opacity:1;
+transform:scale(1);
+
+}
+
+}
+
+.nav{
+
+position:absolute;
+top:50%;
+transform:translateY(-50%);
+width:60px;
+height:60px;
+border:none;
+border-radius:50%;
+cursor:pointer;
+font-size:28px;
+background:rgba(255,255,255,.15);
+color:white;
+backdrop-filter:blur(15px);
+transition:.3s;
+
+}
+
+.nav:hover{
+
+transform:translateY(-50%) scale(1.08);
+
+}
+
+.prev{
+
+left:-30px;
+
+}
+
+.next{
+
+right:-30px;
+
+}
+
+.dots{
+
+display:flex;
+justify-content:center;
+gap:12px;
+margin-top:25px;
+
+}
+
+.dot{
+
+width:14px;
+height:14px;
+background:#888;
+border-radius:50%;
+transition:.3s;
+
+}
+
+.dot.active{
+
+background:#ff5fa2;
+transform:scale(1.25);
+
+}
+
+/*======================================================
+PREGUNTA
+======================================================*/
+
+.question-card{
+
+max-width:700px;
+margin:120px auto;
+padding:60px;
+text-align:center;
+
+}
+
+.question-card h2{
+
+font-size:36px;
+margin-bottom:15px;
+
+}
+
+.question-card p{
+
+font-size:22px;
+margin-bottom:35px;
+
+}
+
+.buttons{
+
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+
+}
+
+.buttons button{
+
+padding:18px 38px;
+font-size:18px;
+border:none;
+border-radius:60px;
+cursor:pointer;
+font-weight:600;
+transition:.3s;
+
+}
+
+.yes{
+
+background:#39d98a;
+color:white;
+
+}
+
+.yes:hover{
+
+transform:scale(1.08);
+
+}
+
+.no{
+
+background:#ff5d5d;
+color:white;
+position:relative;
+
+}
+
+/*======================================================
+FINAL
+======================================================*/
+
+#finalSection{
+
+padding:120px 20px;
+display:flex;
+justify-content:center;
+align-items:center;
+position:relative;
+
+}
+
+.overlay-blur{
+
+position:absolute;
+inset:0;
+backdrop-filter:blur(20px);
+background:rgba(0,0,0,.35);
+
+}
+
+.final-card{
+
+position:relative;
+max-width:900px;
+padding:50px;
+text-align:center;
+z-index:5;
+
+}
+
+.final-photo{
+
+width:100%;
+max-height:650px;
+object-fit:cover;
+border-radius:25px;
+margin-bottom:40px;
+box-shadow:0 25px 60px rgba(0,0,0,.5);
+
+}
+
+#finalMessage{
+
+font-size:22px;
+line-height:2;
+white-space:pre-line;
+margin-bottom:40px;
+
+}
+
+#finalButton{
+
+padding:18px 40px;
+font-size:18px;
+font-weight:600;
+border:none;
+border-radius:60px;
+cursor:pointer;
+background:linear-gradient(135deg,#ff5fa2,#ff8ec5);
+color:white;
+transition:.35s;
+
+}
+
+#finalButton:hover{
+
+transform:translateY(-6px);
+
+}
+
+/*======================================================
+BOTÓN SUBIR
+======================================================*/
+
+#topButton{
+
+position:fixed;
+right:25px;
+bottom:120px;
+width:55px;
+height:55px;
+border:none;
+border-radius:50%;
+background:#ff5fa2;
+color:white;
+font-size:24px;
+cursor:pointer;
+display:none;
+z-index:500;
+
+}
+
+/*======================================================
+MENSAJE NO
+======================================================*/
+
+#invalidMessage{
+
+position:fixed;
+top:30px;
+left:50%;
+transform:translateX(-50%);
+padding:16px 30px;
+background:#ff5fa2;
+border-radius:40px;
+font-weight:600;
+display:none;
+z-index:9999;
+
+}
+
+/*======================================================
+CORAZONES
+======================================================*/
+
+#floating-hearts{
+
+position:fixed;
+inset:0;
+overflow:hidden;
+pointer-events:none;
+z-index:-1;
+
+}
+
+.heart{
+
+position:absolute;
+color:#ff8bbf;
+font-size:20px;
+animation:floatHeart linear forwards;
+
+}
+
+@keyframes floatHeart{
+
+0%{
+
+transform:translateY(100vh) scale(.6);
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120vh) scale(1.4);
+opacity:0;
+
+}
+
+}
+
+/*======================================================
+ANIMACIÓN SCROLL
+======================================================*/
+
+.reveal{
+
+opacity:0;
+transform:translateY(60px);
+transition:1s;
+
+}
+
+.reveal.active{
+
+opacity:1;
+transform:none;
+
+}
+
+.hidden{
+
+display:none;
+
+}
+
+/*======================================================
+RESPONSIVE
+======================================================*/
+
+@media(max-width:768px){
+
+.hero-card{
+
+padding:35px;
+
+}
+
+.hero-card h1{
+
+font-size:45px;
+
+}
+
+.hero-card h3{
+
+font-size:34px;
+
+}
+
+.counter{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.slide img{
+
+height:380px;
+
+}
+
+.nav{
+
+display:none;
+
+}
+
+.question-card{
+
+padding:35px;
+
+}
+
+.final-card{
+
+padding:25px;
+
+}
+
+#finalMessage{
+
+font-size:18px;
+
+}
+
+.buttons{
+
+flex-direction:column;
+
+}
+
+.buttons button{
+
+width:100%;
+
+}
+
+}
